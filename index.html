@@ -685,6 +685,25 @@
         max-width: 12ch;
       }
     }
+
+    /* 2026-04-29: replace abstract gradient placeholders with real */
+    /* photographs (grok-imagine-image-pro photorealistic). Original */
+    /* gradients kept as fallback if assets/*.jpg fails to load. */
+    .product-visual,
+    .panel-image {
+      position: relative;
+    }
+    .product-visual > img,
+    .panel-image > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: inherit;
+      z-index: 2;
+      display: block;
+    }
   </style>
 </head>
 <body>
@@ -717,7 +736,7 @@
         </div>
 
         <div class="hero-panel" aria-hidden="true">
-          <div class="panel-image"></div>
+          <div class="panel-image"><img src="assets/hero-breakfast.jpg" alt="Harbor Breakfast Set — hand-thrown ceramic mug, two small bowls, side plate, and creamer in matching gull-grey slip on a pine kitchen table by a coastal Maine window" loading="eager" fetchpriority="high"></div>
           <div class="panel-note">
             <div>
               <strong>Harbor Breakfast Set</strong>
@@ -742,7 +761,7 @@
 
         <div class="products">
           <article class="product">
-            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #dfe8ea, #f2dfcd); --piece-bg: linear-gradient(145deg, #b96f4c, #874c33); --piece-transform: rotate(-5deg) scale(1.02);"></div>
+            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #dfe8ea, #f2dfcd); --piece-bg: linear-gradient(145deg, #b96f4c, #874c33); --piece-transform: rotate(-5deg) scale(1.02);"><img src="assets/harbor-mug.jpg" alt="Harbor Mug — wheel-thrown terracotta mug with thumb-rest handle and satin fog-blue interior, on weathered driftwood" loading="lazy"></div>
             <div>
               <h3>Harbor Mug</h3>
               <p>Generous wheel-thrown mug with thumb-rest handle and a satin fog-blue interior.</p>
@@ -754,7 +773,7 @@
           </article>
 
           <article class="product">
-            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #e8dccd, #cfdde1); --piece-bg: linear-gradient(145deg, #efd4bf, #bc8866 76%, #9f654c); --piece-transform: rotate(8deg) scale(1.08);"></div>
+            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #e8dccd, #cfdde1); --piece-bg: linear-gradient(145deg, #efd4bf, #bc8866 76%, #9f654c); --piece-transform: rotate(8deg) scale(1.08);"><img src="assets/tidepool-bowl.jpg" alt="Tidepool Bowl — low serving bowl with shell-pink wash over dark stoneware, tide-marked rim, on linen with dried sea lavender" loading="lazy"></div>
             <div>
               <h3>Tidepool Bowl</h3>
               <p>Low serving bowl with shell-pink wash over dark stoneware and a tide-marked rim.</p>
@@ -766,7 +785,7 @@
           </article>
 
           <article class="product">
-            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #d5e6e3, #f4e7d9); --piece-bg: linear-gradient(145deg, #a95f42, #6f3f30); --piece-transform: rotate(-2deg) scale(0.96);"></div>
+            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #d5e6e3, #f4e7d9); --piece-bg: linear-gradient(145deg, #a95f42, #6f3f30); --piece-transform: rotate(-2deg) scale(0.96);"><img src="assets/cliffside-pourer.jpg" alt="Cliffside Pourer — terracotta pitcher with pinched lip, sanded foot ring, and cream slip drips, with wildflower stems behind" loading="lazy"></div>
             <div>
               <h3>Cliffside Pourer</h3>
               <p>Pitcher for wildflower stems, cream, or cider with a pinched lip and sanded foot.</p>
@@ -778,7 +797,7 @@
           </article>
 
           <article class="product">
-            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #dae8ec, #edd6c7); --piece-bg: linear-gradient(145deg, #d4a88b, #b16f54 74%, #8d523b); --piece-transform: rotate(5deg) scale(1.05);"></div>
+            <div class="product-visual" style="--visual-bg: linear-gradient(145deg, #dae8ec, #edd6c7); --piece-bg: linear-gradient(145deg, #d4a88b, #b16f54 74%, #8d523b); --piece-transform: rotate(5deg) scale(1.05);"><img src="assets/breakwater-vase.jpg" alt="Breakwater Vase — tall sculptural vessel with brushed sand-and-umber slip and sea-glass blue fingerprint marks at the rim, in golden window light" loading="lazy"></div>
             <div>
               <h3>Breakwater Vase</h3>
               <p>Tall sculptural vessel with a brushed slip surface that catches evening window light.</p>
